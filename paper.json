@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 82614,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "6b8ff2ffb5f191f380023fc432e70aa48930a8a1e14c0cbcee01c4bd82901c5a",
+      "sha256": "6b8ff2ffb5f191f380023fc432e70aa48930a8a1e14c0cbcee01c4bd82901c5a"
+    },
+    "source": {
+      "bytes": 8328,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "92de6d762edf28b09da3d666d17faafa2c31e61fd97e9135d796bb26d9699bfa",
+      "sha256": "92de6d762edf28b09da3d666d17faafa2c31e61fd97e9135d796bb26d9699bfa"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "By comparing weighted traces on subspaces of equal dimension, we prove that the two-contrast Young bound of Abed, Nikolaeva and Novikov is sharp in every positive even dimension (arXiv:2610.34388v1, §11.1, Conjecture 11.1, final clause, p. 57). We find the exact loss in odd dimension and characterize the maximizing triples for interior contrasts. At fixed density the same spectral ratio gives sharp constants for two forms of Young’s inequality when the powered moduli have equal contrast.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.25329933",
+    "current_version": 1,
+    "doi": "10.5281/zenodo.25329934",
+    "kind": "note",
+    "lean_source": {
+      "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 82614,
+      "sha256": "6b8ff2ffb5f191f380023fc432e70aa48930a8a1e14c0cbcee01c4bd82901c5a",
+      "url": "/api/v1/collected-papers/ann2610i8/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T14:04:33.995637069Z",
+    "record": "ann2610i8",
+    "repository_name": "10.5281-zenodo.25329933-proof-of-the-two-contrast-young-conjecture-of-abed-nikolaeva-and-novikov",
+    "source": {
+      "bytes": 8328,
+      "sha256": "92de6d762edf28b09da3d666d17faafa2c31e61fd97e9135d796bb26d9699bfa",
+      "url": "/api/v1/collected-papers/ann2610i8/files/source?version=1"
+    },
+    "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T14:04:33.995637069Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "ann2610i8"
+  }
+}
